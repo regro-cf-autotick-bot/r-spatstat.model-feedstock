@@ -1,15 +1,15 @@
-{% set version = "3.7-2" %}
+{% set version = "3.7-3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-spatstat.model
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/spatstat.model_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/spatstat.model/spatstat.model_{{ version }}.tar.gz
-  sha256: e615dff1725c68d87742f567caf90027e417c0ef4197fdc74c96b9d4c034eef6
+  sha256: 19aa4f0fcb5415f5ee73976fea24c5880d7d3cb5b3e81d2bd82d9e4479d8a6ac
 
 build:
   number: 0
